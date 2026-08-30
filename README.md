@@ -116,6 +116,8 @@ Each CHVE is documented as a single Markdown file and typically includes:
 
 - Exploit Examples
 
+- Demonstration Exploits (magic / mentalism, when applicable)
+
 - Documented Real-World Exploitation (when available)
 
 - Preconditions
