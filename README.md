@@ -138,6 +138,8 @@ Not all fields are mandatory, but clarity and neutrality are required.
 
 Where possible, each CHVE should include at least one **citable real-world exploitation**—for example a well-documented incident, official crime or fraud statistics, or a public enforcement action—so readers can connect the abstract vulnerability to observable practice. Prefer primary or official sources; keep language neutral and defensive in intent.
 
+**Research is ongoing, and we need help verifying sources.** Most references have not yet been checked against the full text, often because the source is behind a paywall. A citation should not be taken as confirmation that the source supports every associated claim. Help is welcome to verify citations, check claims against accessible source material, and identify lawful open-access versions or equivalent sources.
+
 **Magic and mentalism are accepted.** Stage magic, mentalism, and similar performance tricks are in-scope as *demonstration exploits*: they are typically low-harm and consensual, but they reliably illustrate the same cognitive, attentional, and social failure modes that scams and social engineering abuse. When used in a CHVE, describe the *principle* (what the audience is led to assume or miss), not a how-to for deception. Cite a documented effect, performer literature, or experimental work on misdirection where possible. Do not treat entertainment examples as a substitute for documented harmful exploitation when the latter exists.
 
 ---
