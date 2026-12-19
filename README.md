@@ -221,7 +221,7 @@ Please read `CONTRIBUTING.md` before submitting a CHVE. In short:
 
 - Avoid ideology, politics, or personal attacks
 
-Disagreements belong in pull request dnot pop psychologyiscussions, not in CHVE documents.
+Disagreements belong in pull request discussions, not in CHVE documents.
 
 ---
 
